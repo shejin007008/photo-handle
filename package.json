@@ -1,0 +1,17 @@
+{
+  "name": "photo-segmentation-app",
+  "version": "1.0.0",
+  "description": "人像分割网页应用 - 上传照片并智能去除背景",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "node api/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.33.2"
+  }
+}
